@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library | Epic Free</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo" onclick="window.location.href='index.html'">EPIC FREE</div>
+            <a href="index.html" class="nav-link" data-i18n="store">Store</a>
+            <a href="library.html" class="nav-link active" data-i18n="library">Library</a>
+            <a href="#" class="nav-link">Unreal Engine</a>
+        </div>
+        <div class="nav-right">
+          
+            <select id="lang-selector"
+                style="background: #333; color: white; border: none; padding: 0.5rem; margin-right: 1rem; border-radius: 4px;">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="tr">Türkçe</option>
+            </select>
+            <a href="support.html" class="nav-link" data-i18n="support">Support</a>
+            <div class="divider" style="width: 1px; height: 20px; background: #555;"></div>
+            <a href="login.html" class="nav-link" id="auth-link" data-i18n="signin">Sign In</a>
+            <a href="#" class="download-btn" data-i18n="download">Download</a>
+        </div>
+    </nav>
+
+    <main class="section-container">
+        <div class="section-header">
+            <h2 class="section-title" data-i18n="library">Your Library</h2>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <input type="text" placeholder="Search"
+                    style="padding: 0.5rem; background: var(--epic-light-gray); border: none; color: white; border-radius: 4px;">
+                <span style="color: var(--text-gray); cursor: pointer;">Filter</span>
+            </div>
+        </div>
+
+        <div class="library-grid" id="library-grid">
+          
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

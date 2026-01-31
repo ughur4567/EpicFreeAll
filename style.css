@@ -1,0 +1,390 @@
+:root {
+    --epic-black: #121212;
+    /* Deepest background */
+    --epic-dark-gray: #1b1b1b;
+    /* Cards/Secondary */
+    --epic-light-gray: #2a2a2a;
+    /* Tertiary/Inputs */
+    --epic-blue: #0078f2;
+    --epic-blue-hover: #0056b3;
+    --text-white: #f5f5f5;
+    --text-gray: #9e9e9e;
+    /* Lighter gray for better contrast */
+    --font-main: 'Inter', sans-serif;
+    --transition-speed: 0.2s;
+    /* Snappier */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-main);
+}
+
+body {
+    background-color: var(--epic-black);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all var(--transition-speed);
+}
+
+ul {
+    list-style: none;
+}
+
+/* Navigation - Polished */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    /* Slightly taller */
+    background-color: var(--epic-dark-gray);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-size: 0.9rem;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    /* More spacing */
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 1.1rem;
+    /* Slightly smaller, more refined */
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+.nav-link {
+    color: #ccc;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+}
+
+.download-btn {
+    background-color: var(--epic-blue);
+    padding: 0.7rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: background-color var(--transition-speed);
+}
+
+.download-btn:hover {
+    background-color: var(--epic-blue-hover);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 70vh;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.hero-slide {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    /* Align content to bottom left */
+    padding: 4rem;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(18, 18, 18, 1) 0%, rgba(18, 18, 18, 0) 50%);
+    /* Gradient from bottom up */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-desc {
+    font-size: 1.1rem;
+    color: #eee;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.btn-primary {
+    background-color: white;
+    color: black;
+    padding: 1rem 2.5rem;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #ddd;
+    transform: translateY(-2px);
+}
+
+/* Game Grid */
+.section-container {
+    padding: 2rem 3rem;
+    /* More horizontal padding */
+    max-width: 1600px;
+    /* Wider container */
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    /* Precise sizing */
+    font-weight: 600;
+    color: white;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    /* Adaptive */
+    gap: 1.8rem;
+    /* Polished gap */
+}
+
+/* Expansion transition */
+#featured-grid {
+    max-height: 100%;
+    overflow: hidden;
+}
+
+#featured-grid.expanded {
+    max-height: none;
+}
+
+.game-card {
+    background-color: transparent;
+    transition: transform 0.2s, opacity 0.2s;
+    cursor: pointer;
+    border-radius: 4px;
+    /* No background on card itself, just image + text */
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    opacity: 1;
+}
+
+/* Dim others on hover effect (advanced polish)? user didn't ask, keeping simple */
+
+.game-image {
+    width: 100%;
+    aspect-ratio: 3/4;
+    /* Official vertical ratio */
+    background-color: var(--epic-light-gray);
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.game-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.game-card:hover .game-image img {
+    transform: scale(1.05);
+    /* Subtle zoom */
+}
+
+.game-title {
+    font-size: 1rem;
+    font-weight: 500;
+    /* Regular weight */
+    margin-bottom: 0.3rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: white;
+}
+
+.game-publisher {
+    font-size: 0.75rem;
+    /* Small caps look */
+    color: var(--text-gray);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.game-price {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.free-badge {
+    background-color: var(--epic-blue);
+    color: white;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* Forms (Login/Signup/Support) */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 2rem;
+}
+
+.auth-card {
+    background-color: var(--epic-dark-gray);
+    padding: 3.5rem;
+    border-radius: 0px;
+    /* Sharper */
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.auth-logo {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.6rem;
+    color: #ccc;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1.1rem;
+    background-color: transparent;
+    border: 1px solid #555;
+    border-radius: 3px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-input:focus {
+    border-color: white;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 1.2rem;
+    background-color: var(--epic-blue);
+    border: none;
+    border-radius: 3px;
+    color: white;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    transition: background-color 0.2s;
+}
+
+.auth-btn:hover {
+    background-color: var(--epic-blue-hover);
+}
+
+.auth-links {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.auth-links a {
+    text-decoration: none;
+    color: white;
+    margin-left: 0.2rem;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+/* Library specific */
+.library-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    /* Smaller cards */
+    gap: 2rem;
+}

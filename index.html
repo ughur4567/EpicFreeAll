@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epic Free | Official Site</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo" onclick="window.location.href='index.html'">EPIC FREE</div>
+            <a href="index.html" class="nav-link active" data-i18n="store">Store</a>
+            <a href="library.html" class="nav-link" data-i18n="library">Library</a>
+            <a href="#" class="nav-link">Unreal Engine</a>
+        </div>
+        <div class="nav-right">
+           
+            <select id="lang-selector"
+                style="background: #333; color: white; border: none; padding: 0.5rem; margin-right: 1rem; border-radius: 4px;">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="tr">Türkçe</option>
+            </select>
+
+            <a href="support.html" class="nav-link" data-i18n="support">Support</a>
+            <div class="divider" style="width: 1px; height: 20px; background: #555;"></div>
+            <a href="login.html" class="nav-link" id="auth-link" data-i18n="signin">Sign In</a>
+            <a href="#" class="download-btn" data-i18n="download">Download</a>
+        </div>
+    </nav>
+
+    <main>
+        
+        <section class="hero">
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Experience the Future of Gaming</h1>
+                    <p class="hero-desc">Discover the latest hits and timeless classics. Play for free or buy the newest
+                        releases.</p>
+                    <a href="#" class="btn-primary">Buy Now</a>
+                </div>
+            </div>
+          
+        </section>
+
+       
+        <section class="section-container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="featured">Featured Games</h2>
+                <a href="#" class="nav-link" style="font-size: 0.8rem;" data-i18n="viewAll">VIEW ALL</a>
+            </div>
+
+           
+            <div class="game-grid" id="featured-grid">
+             
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <button id="view-more-btn" onclick="toggleViewMore()" class="btn-primary"
+                    style="background-color: var(--epic-light-gray); color: white;" data-i18n="viewMore">View
+                    More</button>
+            </div>
+        </section>
+
+        
+        <section class="section-container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="news">Latest News</h2>
+            </div>
+            <div class="game-grid" id="news-grid" style="grid-template-columns: repeat(3, 1fr);">
+              
+            </div>
+        </section>
+
+      
+        <section class="section-container" style="background-color: var(--epic-dark-gray);">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="freeGames">Free Games</h2>
+            </div>
+            <div class="game-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="game-card">
+                    <div class="game-image" style="aspect-ratio: 16/9;">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop"
+                            alt="Red Dead Redemption 2">
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Red Dead Redemption 2</h3>
+                        <div class="game-publisher">Free Now - Jan 20</div>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <div class="game-image" style="aspect-ratio: 16/9;">
+                        <img src="https://images.unsplash.com/photo-1614294148960-9aa740632a87?q=80&w=2070&auto=format&fit=crop"
+                            alt="Cyberpunk 2077">
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Cyberpunk 2077</h3>
+                        <div class="game-publisher">Coming Soon</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="section-container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="reviews">User Reviews</h2>
+            </div>
+            <div class="game-grid" id="reviews-grid">
+                <div class="game-card" style="padding: 1.5rem; background: var(--epic-light-gray); cursor: default;">
+                    <div style="color: gold; margin-bottom: 0.5rem;">★★★★★</div>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;">"Epic Free is the best platform ever! I got so
+                        many AAA games for free."</p>
+                    <div style="font-size: 0.8rem; color: var(--text-gray);">- Gamer123</div>
+                </div>
+                <div class="game-card" style="padding: 1.5rem; background: var(--epic-light-gray); cursor: default;">
+                    <div style="color: gold; margin-bottom: 0.5rem;">★★★★★</div>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;">"Finally, a place where I can play games without
+                        breaking the bank."</p>
+                    <div style="font-size: 0.8rem; color: var(--text-gray);">- AlexP</div>
+                </div>
+                <div class="game-card" style="padding: 1.5rem; background: var(--epic-light-gray); cursor: default;">
+                    <div style="color: gold; margin-bottom: 0.5rem;">★★★★★</div>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;">"Support team is fast and the library is huge.
+                        Highly recommend!"</p>
+                    <div style="font-size: 0.8rem; color: var(--text-gray);">- SarahG</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="padding: 4rem 2rem; background-color: var(--epic-dark-gray); margin-top: 4rem; text-align: center; color: var(--text-gray);">
+        <p>&copy; 2026 Epic Free. All rights reserved.</p>
+        <div style="margin-top: 1rem;">
+            <a href="support.html" style="margin: 0 1rem; color: var(--text-gray);">Support</a>
+            <a href="#" style="margin: 0 1rem; color: var(--text-gray);">Terms</a>
+            <a href="#" style="margin: 0 1rem; color: var(--text-gray);">Privacy</a>
+        </div>
+    </footer>
+
+
+    <div id="news-modal" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.8); backdrop-filter: blur(5px);">
+        <div class="modal-content" style="background-color: var(--epic-dark-gray); margin: 10% auto; padding: 2rem; border-radius: 8px; width: 80%; max-width: 800px; position: relative; border: 1px solid #444;">
+            <span class="close-modal" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <div id="news-modal-body">
+              
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+</html>

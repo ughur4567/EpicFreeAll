@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Details | Epic Free</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo" onclick="window.location.href='index.html'">EPIC FREE</div>
+            <a href="index.html" class="nav-link">Store</a>
+            <a href="library.html" class="nav-link">Library</a>
+            <a href="#" class="nav-link">Unreal Engine</a>
+        </div>
+        <div class="nav-right">
+            
+            <select id="lang-selector"
+                style="background: #333; color: white; border: none; padding: 0.5rem; margin-right: 1rem; border-radius: 4px;">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="tr">Türkçe</option>
+            </select>
+            <a href="support.html" class="nav-link">Support</a>
+            <div class="divider" style="width: 1px; height: 20px; background: #555;"></div>
+            <a href="login.html" class="nav-link" id="auth-link">Sign In</a>
+            <a href="#" class="download-btn">Download</a>
+        </div>
+    </nav>
+
+    <main class="section-container" id="game-details-container" style="padding-top: 2rem;">
+       
+        <div style="text-align: center; color: #888;">Loading game details...</div>
+    </main>
+
+    <footer
+        style="padding: 4rem 2rem; background-color: var(--epic-dark-gray); margin-top: 4rem; text-align: center; color: var(--text-gray);">
+        <p>&copy; 2026 Epic Free. All rights reserved.</p>
+        <div style="margin-top: 1rem;">
+            <a href="support.html" style="margin: 0 1rem; color: var(--text-gray);">Support</a>
+            <a href="#" style="margin: 0 1rem; color: var(--text-gray);">Terms</a>
+            <a href="#" style="margin: 0 1rem; color: var(--text-gray);">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+       
+        document.addEventListener('DOMContentLoaded', () => {
+            renderGameDetails();
+        });
+    </script>
+</body>
+
+</html>
